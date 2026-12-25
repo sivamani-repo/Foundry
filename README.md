@@ -2,7 +2,7 @@
 
 A collection of small web development projects built while learning and exploring frontend development.
 
-## Day 01 – React.js-HOOKS | December 25, 2026
+## Day 01 | December 25, 2026
 
 🎄 **Merry Christmas!** Starting my React.js learning journey on December 25, 2026.
 
