@@ -1,16 +1,63 @@
-# React + Vite
+# Sequence Counter
+counter application built with React, JavaScript, and CSS.
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Project Information
+- Project: Sequence Counter
+- Organization: Foundry
+- Category: Frontend Development
+- Framework: React
+- Build Tool: Vite
+- Language: JavaScript
+- Styling: CSS
+- Complexity: Beginner
+- Status: Completed
 
-Currently, two official plugins are available:
+## Overview
+It supports increment and decrement operations through a minimal user interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Initializes the counter with a default value of 5.
+- Increments the current value by one.
+- Decrements the current value by one.
+- Prevents decrementing below zero.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Architecture
 
-## Expanding the Oxlint configuration
+The application follows a single-component architecture.
+The `App` component manages application state and user interactions.
+React's `useState` Hook maintains the counter and validation message.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## State Management
+
+| State | Initial Value | Description |
+|---|---|---|
+| count | 5 | Current counter value |
+| msg | Empty string | Validation feedback |
+
+
+## Project Structure
+
+```text
+sequence-counter/
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+├── public/
+├── index.html
+├── package.json
+└── README.md
+```
+
+## Installation
+
+```bash
+git clone <repository-url>
+cd sequence-counter
+npm install
+npm run dev
+```
+
+## Maintained By
+Dasari Sivamani
