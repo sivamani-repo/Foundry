@@ -6,7 +6,7 @@ function App() {
   <>
     <Counter/>
     <Counter/>
-  
+    <Counter/>
   </>);
 }
 
